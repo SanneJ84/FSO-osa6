@@ -1,0 +1,22 @@
+.anecdoteInput {
+  margin-bottom: 20px;
+}
+
+.createBtn {
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  margin: 4px 5px;
+  cursor: pointer;
+}
+
+.voteBtn {
+  background-color: #99be9a;
+  border: none;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  margin: 4px 2px;
+  cursor: pointer;
+}
